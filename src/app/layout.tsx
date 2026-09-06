@@ -5,46 +5,18 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://miguelacm.es/tools
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: "Analizador de Metadatos EXIF GPS Online Gratis",
-    template: "%s | Metadata Analyzer",
-  },
-  description:
-    "Analiza, elimina y edita metadatos EXIF, GPS, IPTC y XMP de imágenes. Ver coordenadas GPS, borrar metadatos sin pérdida de calidad. 100% en el navegador, sin registro.",
-  keywords: [
-    "analizador metadatos exif online",
-    "eliminar metadatos imagen online",
-    "quitar gps foto gratis",
-    "exif viewer online",
-    "borrar metadatos jpeg gratis",
-    "metadata remover image",
-    "exif gps remover",
-    "limpiar metadatos foto",
-    "ver exif imagen",
-    "metadata analyzer free",
-  ],
+  title: { default: "Metadata Analyzer — Free Online Tool", template: "%s | Metadata Analyzer" },
+  description: "Analyze, remove and edit EXIF, GPS, IPTC and XMP metadata. Lossless for JPEG. Privacy risk indicator.",
   authors: [{ name: "Miguel Ángel Colorado Marin", url: "https://miguelacm.es" }],
   creator: "Miguel Ángel Colorado Marin",
-  openGraph: {
-    title: "Analizador de Metadatos EXIF GPS Online Gratis",
-    description:
-      "Analiza, elimina y edita metadatos EXIF, GPS, IPTC y XMP de imágenes. Lossless. Sin registro. Por MACM.",
-    url: SITE_URL,
-    siteName: "Metadata Analyzer — MACM",
-    type: "website",
-    locale: "es_ES",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Analizador de Metadatos EXIF GPS Online Gratis",
-    description: "Analiza, limpia y edita metadatos de imágenes. Sin registro. Por MACM · miguelacm.es",
-  },
+  openGraph: { title: "Metadata Analyzer — Free Online Tool", description: "Analyze, remove and edit EXIF, GPS, IPTC and XMP metadata. Lossless for JPEG. Privacy risk indicator.", url: SITE_URL, siteName: "Metadata Analyzer — MACM", type: "website" },
+  twitter: { card: "summary_large_image", title: "Metadata Analyzer — Free Online Tool", description: "Analyze, remove and edit EXIF, GPS, IPTC and XMP metadata. Lossless for JPEG. Privacy risk indicator." },
   robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="en">
       <head>
         <link rel="author" href="https://miguelacm.es" />
         <meta name="author" content="Miguel Ángel Colorado Marin" />
@@ -53,24 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         {children}
         <footer className="pb-8 text-center text-xs text-text-muted/40">
-          ⚡ por{" "}
-          <a
-            href="https://miguelacm.es"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            MACM · miguelacm.es
-          </a>
+          ⚡ by{" "}
+          <a href="https://miguelacm.es" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">MACM · miguelacm.es</a>
           {" · "}
-          <a
-            href="https://github.com/m-a-c-m/MetadataAnalyzer"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            Código abierto
-          </a>
+          <a href="https://github.com/m-a-c-m/MetadataAnalyzer" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">Open source</a>
         </footer>
       </body>
     </html>

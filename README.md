@@ -1,6 +1,6 @@
-# 🔍 Metadata Analyzer — EXIF, GPS, IPTC & XMP Image Privacy Tool
+# Metadata Analyzer — Free Online Tool
 
-**Free online image metadata analyzer, remover and editor.** Analyze every EXIF, GPS, IPTC and XMP tag embedded in your photos, detect GPS coordinates with a map link, strip metadata losslessly from JPEG files and edit any field — all without uploading anything to a server. No sign-up, no ads, 100% client-side.
+**Metadata Analyzer.** Analyze, remove and edit EXIF, GPS, IPTC and XMP metadata. Lossless for JPEG. Privacy risk indicator. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/metadata-analyzer](https://miguelacm.es/tools/metadata-analyzer)
 
@@ -13,16 +13,9 @@
 
 ## ✨ Features
 
-- 🔍 **Análisis completo / Full metadata analysis:** Lee EXIF, GPS, IPTC y XMP con secciones organizadas: cámara, exposición, fechas, software, autor, copyright y editorial
-- 🔴 **Indicador de privacidad / Privacy risk indicator:** Alerta visual inmediata — rojo si hay GPS, amarillo si hay datos del dispositivo, verde si está limpia
-- 📍 **Link GPS al mapa / GPS map link:** Las coordenadas detectadas abren directamente en OpenStreetMap
-- 🧹 **Limpieza lossless / Lossless clean (JPEG):** Manipulación binaria directa de segmentos — los píxeles no se tocan, cero pérdida de calidad
-- ✂️ **Modos de limpieza / Clean modes:** Eliminar todo, solo GPS, o solo datos cámara/dispositivo
-- ✏️ **Edición de metadatos / Metadata editing:** Modifica GPS, fecha, marca, modelo, autor y copyright sin recomprimir la imagen (solo JPEG)
-- 📋 **Export JSON:** Visualiza y copia todos los metadatos en bruto como JSON
-- 🌐 **Tabla de plataformas / Platform table:** Instagram, email, Telegram, Drive — cuáles eliminan metadatos y cuáles no
-- 🔒 **Sin servidor / Zero server:** Tus fotos nunca salen de tu dispositivo
-- 📦 **Embebible / Embeddable:** Úsalo como iframe en cualquier web
+- **🕵️ Full metadata readout:** EXIF, GPS, IPTC and XMP parsed locally with exifr and piexifjs.
+- **🧹 Strip and edit:** Remove metadata losslessly from JPEG or edit what ships with your photos.
+- **🔒 100% private:** Photos are analyzed on your device; nothing is uploaded.
 
 ---
 
@@ -41,13 +34,12 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/metadata-analyzer
+NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/metadata-analyzer
 ```
 
 ---
 
 ## 📦 Embed on your website
-
-### Iframe (plug & play)
 
 ```html
 <iframe
@@ -55,7 +47,7 @@ NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/metadata-analyzer
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Metadata Analyzer — EXIF GPS IPTC"
+  title="Metadata Analyzer — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -64,11 +56,11 @@ NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/metadata-analyzer
 
 ```html
 <a href="https://miguelacm.es/tools/metadata-analyzer" target="_blank" rel="noopener">
-  Analizador de metadatos EXIF GPS gratis por MACM
+  Metadata Analyzer — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -76,12 +68,12 @@ NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/metadata-analyzer
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
-| [exifr](https://github.com/MikeKovarik/exifr) | 7 | Full EXIF / GPS / IPTC / XMP parsing |
-| [piexifjs](https://github.com/hMatoba/piexifjs) | 1 | Lossless EXIF writing and editing |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
+| `exifr` | — | Core logic |
+| `piexifjs` | — | Core logic |
 
 ---
 
